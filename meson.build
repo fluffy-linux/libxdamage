@@ -67,6 +67,7 @@ lib = library(
   dependencies: [dep_damageproto, dep_libxfixes, dep_fixesproto,
                  dep_xextproto, dep_libx11, dep_xproto],
   version: '1.1.0',
+  darwin_versions: [ '3.0.0', '3.0.0' ],
   install: true,
 )
 
